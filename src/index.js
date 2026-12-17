@@ -1,0 +1,13 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+// Entry point: the card's modules in their original order. scripts/bundle.mjs concatenates them in this order into the
+// single classic script the card ships as.
+import "./card-picker.js";
+import "./i18n/strings.js";
+import "./core.js";
+import "./days.js";
+import "./sources.js";
+import "./picture.js";
+import "./styles.js";
+import "./cards.js";
+import "./visual-editors.js";
+import "./register.js";
